@@ -1,92 +1,117 @@
-# 👨🏻‍💻Customer Behavior Data Analyst Portfolio Project
-This project represents a complete, industry standard, end-to-end data analytics workflow, designed to mirror the real responsibilities of professional analysts in modern business environments. The project encompasses all critical stages of data analysis, from data preparation and modeling to insight generation, visualization, and reporting.
+👨🏻‍💻 Customer Behavior Data Analyst Portfolio Project
 
-This project is perfect for:
-- 📊 Data Analyst aspirants who want to build a strong **Portfolio Project** for interviews and LinkedIn
-- 📚 Anyone learning Python, SQL, and Power BI
-- 💼 Professionals preparing for interviews in Data Analytics, Data Science or Product Analytics roles
+This project demonstrates a full, end-to-end data analytics workflow, aligned with real-world responsibilities of a Data Analyst.
+It focuses on data preparation, analysis, and business insight generation using Python and SQL, followed by clear reporting for stakeholders.
 
-# **🎥 Watch this [YouTube video](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3) to implement the full project from scratch:**  
-[![Advanced Data Analysis Portfolio Project using Retail Customer Data](https://github.com/user-attachments/assets/abbb6371-a0b2-4bec-a304-7c7da98658b6)](https://www.youtube.com/watch?v=x8dfQkKTyP0&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=2)
-🔗 *Link to Video:* [Watch on Youtube](https://www.youtube.com/watch?v=5PrZvPeUw60&list=PLAx-M6Di0SisFJ1rv5M_FRHUlGA5rtUf_&index=3)
+This project is suitable for:
 
+📊 Data Analyst aspirants building a credible portfolio project
 
-## 📌 Project Overview
-The goal of this project is to simulate a corporate-grade end-to-end data analytics workflow, demonstrating the ability to translate raw data into strategic business intelligence by:
+📚 Learners practicing Python + SQL in a realistic workflow
 
-✅ Data Preparation,Modeling & Exploratory Data Analysis (Python): Clean and transform the raw dataset for analysis.
+💼 Candidates preparing for Data Analytics / Data Science / Product Analytics interviews
 
-✅ Data Analysis (SQL): Simulate business transactions, and run queries to extract insights on customer segments, loyalty, and purchase drivers.
+📌 Project Overview
 
-✅ Visualization & Insights (Power BI): Build an interactive dashboard that highlights key patterns and trends, enabling stakeholders to make data-driven decisions.
+The goal is to simulate a business-grade analytics pipeline and demonstrate the ability to convert raw customer data into actionable insights and recommendations.
 
-✅ Report and Presentation: Write a clear project report summarizing your key findings and business recommendations. Prepare a presentation that visually communicates insights and actionable recommendations to stakeholders.
+Key Components:
 
-![Project Workflow](https://github.com/user-attachments/assets/8bbd5dc9-eb6c-40c1-8f19-c08b4107f654)
+✅ Data Preparation, Modeling & EDA (Python)
 
-## 🛠️ How to Use This Project
+Import raw customer transaction data
 
-1. **Clone the repository**
-   ```bash
-   git clone https://github.com/amlanmohanty1/customer-trends-data-analysis-SQL-Python-PowerBI.git
-   cd customer-trends-data-analysis-SQL-Python-PowerBI
-   ```
-2. **Open Customer_Shopping_Behavior_Analysis.ipynb notebook**
+Handle missing values, duplicates, and data inconsistencies
 
-    This file contains:
+Perform exploratory data analysis to uncover patterns and trends
 
-      - Data Import
+Engineer relevant features for downstream analysis
 
-      - Data exploration
+✅ Data Analysis (SQL)
 
-      - Data cleaning
+Load cleaned data into a relational database
 
-      - Connection to SQL Database
-  
-3. **Load the data from Python notebook into MySQL/PostgreSQL/MS SQL Server**
+Write optimized SQL queries to answer business questions
 
-      - Create a database in SQL
+Analyze:
 
-      - Run Python code to load data into SQL database
-  
-      - Open **customer_behavior_sql_queries.sql**
-  
-      - Answer Business Questions using SQL Queries 
-      
-4. **Connect the SQL Database to Power BI**
+Customer segmentation
 
-      - Open **customer_behavior_dashboard.pbix**
-   
-      - Create interactive dashboard in Power BI
-  
-6. **Create Project Report and Presentation**
+Purchase frequency and value
 
-      - Create project report
-   
-      - Build presentation deck using Gamma AI
-  
-7. **Follow along with the YouTube video for full walkthrough. 👨‍💼**
+Loyalty and repeat behavior
 
+Key revenue drivers
 
-## 📜 License
+✅ Insights & Business Interpretation
 
-MIT — feel free to fork, star, and use in your portfolio.
+Translate analytical outputs into business insights
 
-## 👨‍💻 About the Author
-Hey, I’m Amlan Mohanty, a Data Analyst & Content Creator.
-I break down complex data topics into simple, practical content that actually helps you land a job.
+Identify high-value customer segments
 
- ### 🚀 Stay Connected & Join my Data Community
-If you enjoyed this project and want to keep learning and growing as a data analyst, let’s stay in touch! I regularly share content around SQL, data analytics, portfolio projects, job tips, and more.
+Highlight behavioral trends impacting revenue and retention
 
-🎥 YouTube: [Amlan Mohanty](https://www.youtube.com/@amlanmohanty1)
-- Beginner-friendly tutorials, real-world projects, job and career advice
+✅ Report & Presentation
 
-📺 Instagram: [datacareerschool](https://www.instagram.com/datacareerschool/)
-- Quick SQL tips, data memes, and behind-the-scenes content
+Create a structured project report covering:
 
-💼 LinkedIn: [Amlan Mohanty](https://www.linkedin.com/in/amlanmohanty1/)
-- Let’s connect professionally and grow your data career
+Problem statement
 
+Methodology
 
-## 💡 Thanks for checking out the project! Your support means a lot! Feel free to star ⭐ this repo or share it with someone learning Data Analytics.🚀
+Key findings
+
+Business recommendations
+
+Prepare a presentation suitable for non-technical stakeholders
+
+🛠️ How to Use This Project
+1️⃣ Clone the Repository
+git clone https://github.com/pradhumnaDsawalkar/Customer_behaviour_analysis.git
+cd Customer_behaviour_analysis
+
+2️⃣ Open the Python Notebook
+
+Customer_Shopping_Behavior_Analysis.ipynb
+
+This notebook includes:
+
+Data import and inspection
+
+Exploratory data analysis
+
+Data cleaning and transformation
+
+SQL database connection setup
+
+3️⃣ Load Data into SQL Database
+
+Create a database using MySQL / PostgreSQL / MS SQL Server
+
+Use the Python notebook to load processed data into SQL
+
+Open customer_behavior_sql_queries.sql
+
+Answer predefined business questions using SQL queries
+
+4️⃣ Perform Analysis & Document Insights
+
+Run SQL queries to extract insights
+
+Validate findings using Python where needed
+
+Document conclusions clearly in a report
+
+5️⃣ Create Final Deliverables
+
+Write a concise project report
+
+Build a presentation deck summarizing:
+
+Business context
+
+Analytical approach
+
+Key insights
+
+Actionable recommendations
